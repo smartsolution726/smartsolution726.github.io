@@ -121,4 +121,20 @@ calc();
 <footer class="site"><div class="wrap"><b>Smart Solution | سمارت سوليوشن</b><br>كاميرات مراقبة · شبكات · حلول أمنية متكاملة<br>أم درمان · الخرطوم · بحري</div></footer>
 <a class="wafab" href="https://wa.me/249900544243?text=%D8%A7%D9%84%D8%B3%D9%84%D8%A7%D9%85%20%D8%B9%D9%84%D9%8A%D9%83%D9%85%D8%8C%20%D8%A3%D8%B1%D9%8A%D8%AF%20%D8%A7%D8%B3%D8%AA%D9%81%D8%B3%D8%A7%D8%B1%20%D8%B9%D9%86%20%D8%AE%D8%AF%D9%85%D8%A7%D8%AA%D9%83%D9%85" target="_blank" rel="noopener" aria-label="واتساب"><svg viewBox="0 0 24 24"><path d="M12 2a10 10 0 0 0-8.600 15.100L2 22l5-1.300A10 10 0 1 0 12 2zm5.200 14.100c-.2.600-1.300 1.200-1.800 1.200-.5.100-1 .2-3.300-.7-2.800-1.100-4.500-3.900-4.700-4.100-.1-.2-1.100-1.500-1.100-2.800s.7-2 1-2.200c.2-.3.500-.3.700-.3h.5c.2 0 .4 0 .6.500l.8 1.900c.1.200.1.300 0 .5l-.4.600-.3.300c-.1.200-.3.300-.1.600.2.300.8 1.300 1.700 2.100 1.100 1 2 1.300 2.300 1.400.3.100.4.100.6-.1l.8-1c.2-.3.400-.2.600-.1l1.800.9c.3.100.4.200.5.300.1.200.1.800-.1 1.400z"/></svg></a>
 <script data-goatcounter="https://smartsolution726.goatcounter.com/count" async src="//gc.zgo.at/count.js"></script>
-</body></html>
+<script>
+(function(){
+var IC={camera:'<path d="M3 8h13a2 2 0 0 1 2 2v4a2 2 0 0 1-2 2H3z"/><path d="m18 11 4-2v6l-4-2"/><path d="M7 16v4h6"/>',wifi:'<path d="M5 12a10 10 0 0 1 14 0"/><path d="M8.5 15.5a5 5 0 0 1 7 0"/><circle cx="12" cy="19" r="1"/><path d="M2 8.5a15 15 0 0 1 20 0"/>',shield:'<path d="M12 3 5 6v6c0 4.5 3 7.5 7 9 4-1.5 7-4.5 7-9V6z"/><path d="m9 12 2 2 4-4"/>',remote:'<rect x="7" y="2" width="10" height="20" rx="2"/><path d="M11 18h2"/><circle cx="12" cy="10" r="3"/>',tools:'<path d="M14.7 6.3a4 4 0 0 0-5.4 5.4L3 18l3 3 6.3-6.3a4 4 0 0 0 5.4-5.4l-2.5 2.5-2.2-.5-.5-2.2z"/>',building:'<path d="M3 21h18"/><path d="M5 21V8l7-5 7 5v13"/><path d="M9 21v-6h6v6"/>'};
+function E(t){var d=document.createElement('div');d.textContent=t==null?'':t;return d.innerHTML}
+function U(u){return /^(https?:|mailto:|tel:)/.test(u)?u:'#'}
+fetch('data/content.json?'+Date.now()).then(function(r){return r.json()}).then(function(c){
+try{
+if(c.services&&c.services.length){var g=document.querySelector('#services .grid');g.innerHTML=c.services.map(function(s){return '<div class="card"><div class="ico"><svg viewBox="0 0 24 24">'+(IC[s.icon]||IC.shield)+'</svg></div><h3>'+E(s.title)+'</h3><p>'+E(s.text)+'</p></div>'}).join('')}
+if(c.projects){var sec=document.querySelector('#projects .wrap');sec.querySelectorAll('.proj').forEach(function(x){x.remove()});sec.insertAdjacentHTML('beforeend',c.projects.map(function(p){return '<div class="proj"><div><span class="tag">'+E(p.tag)+'</span><h3 style="color:var(--navy);margin-bottom:8px">'+E(p.title)+'</h3><p style="color:var(--mut)">'+E(p.text)+'</p></div><div class="ph"><div><div style="font-size:3.4rem;font-weight:700;color:#fff;line-height:1.2">'+E(p.big)+'</div><div style="font-size:1.1rem;color:#fff">'+E(p.label)+'</div><div style="margin-top:6px">'+E(p.sub)+'</div></div></div></div>'}).join(''))}
+if(c.faq&&c.faq.length){var f=document.querySelector('#faq .wrap');f.querySelectorAll('details').forEach(function(x){x.remove()});f.insertAdjacentHTML('beforeend',c.faq.map(function(q){return '<details><summary>'+E(q.q)+'</summary><p>'+E(q.a)+'</p></details>'}).join(''))}
+if(c.contact){var k=c.contact,w='https://wa.me/'+String(k.whatsapp||'').replace(/\D/g,'')+'?text='+encodeURIComponent('السلام عليكم، أريد استفسار عن خدماتكم');
+document.querySelectorAll('a[href^="https://wa.me/"]').forEach(function(a){a.href=w});
+var cl=document.querySelector('.clist');if(cl){var ph=String(k.whatsapp||'').replace(/\D/g,'');cl.innerHTML='<a href="tel:+'+ph+'" dir="ltr">'+E(k.phone_display)+'</a><a href="mailto:'+E(k.email)+'" dir="ltr">'+E(k.email)+'</a><a href="'+U(k.facebook)+'" target="_blank" rel="noopener">فيسبوك</a><a href="'+U(k.tiktok)+'" target="_blank" rel="noopener">تيك توك</a>'}}
+}catch(e){}
+}).catch(function(){});
+})();
+</script></body></html>
