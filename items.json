@@ -1,0 +1,99 @@
+{
+  "items": [
+    {
+      "name": "كاميرا خارجية 2MP",
+      "specs": "Bullet، H.265",
+      "price": ""
+    },
+    {
+      "name": "كاميرا داخلية 2MP",
+      "specs": "Dome، H.265",
+      "price": ""
+    },
+    {
+      "name": "كاميرا خارجية 4MP",
+      "specs": "Bullet، H.265",
+      "price": ""
+    },
+    {
+      "name": "كاميرا PTZ",
+      "specs": "دوارة",
+      "price": ""
+    },
+    {
+      "name": "جهاز تسجيل NVR 8 قنوات",
+      "specs": "",
+      "price": ""
+    },
+    {
+      "name": "جهاز تسجيل NVR 16 قناة",
+      "specs": "",
+      "price": ""
+    },
+    {
+      "name": "جهاز تسجيل DVR 8 قنوات",
+      "specs": "",
+      "price": ""
+    },
+    {
+      "name": "هارد ديسك مراقبة 2TB",
+      "specs": "Surveillance",
+      "price": ""
+    },
+    {
+      "name": "هارد ديسك مراقبة 4TB",
+      "specs": "Surveillance",
+      "price": ""
+    },
+    {
+      "name": "هارد ديسك مراقبة 8TB",
+      "specs": "Surveillance",
+      "price": ""
+    },
+    {
+      "name": "سويتش PoE 8 منافذ",
+      "specs": "",
+      "price": ""
+    },
+    {
+      "name": "سويتش PoE 16 منفذ",
+      "specs": "",
+      "price": ""
+    },
+    {
+      "name": "كيبل شبكة Cat6 (متر)",
+      "specs": "",
+      "price": ""
+    },
+    {
+      "name": "كيبل Cat6 (بوكس 305م)",
+      "specs": "",
+      "price": ""
+    },
+    {
+      "name": "محوّل كهرباء 12V",
+      "specs": "",
+      "price": ""
+    },
+    {
+      "name": "راوتر واي فاي",
+      "specs": "",
+      "price": ""
+    },
+    {
+      "name": "شاشة مراقبة",
+      "specs": "",
+      "price": ""
+    },
+    {
+      "name": "UPS",
+      "specs": "",
+      "price": ""
+    },
+    {
+      "name": "رولات وموصلات RJ45",
+      "specs": "",
+      "price": ""
+    }
+  ]
+}
