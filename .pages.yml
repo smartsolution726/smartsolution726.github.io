@@ -5,16 +5,23 @@ content:
   - name: site
     label: محتوى الموقع
     type: file
-    path: data/content.json
+    path: content.json
     fields:
       - name: services
         label: الخدمات
         type: object
         list: true
         fields:
+          - {name: slug, label: اسم الصفحة بالإنجليزي بدون مسافات (لا تغيّره للخدمات الموجودة), type: string}
           - {name: icon, label: الأيقونة, type: select, options: {values: [{value: camera, label: كاميرا}, {value: wifi, label: واي فاي}, {value: shield, label: درع}, {value: remote, label: جوال}, {value: tools, label: صيانة}, {value: building, label: مبنى}]}}
           - {name: title, label: العنوان, type: string}
-          - {name: text, label: الوصف, type: text}
+          - {name: text, label: وصف قصير يظهر على البطاقة, type: text}
+          - {name: details, label: شرح الخدمة في صفحتها, type: text}
+          - {name: bullets, label: ماذا تشمل الخدمة, type: string, list: true}
+          - {name: steps, label: خطوات العمل, type: object, list: true, fields: [{name: t, label: العنوان, type: string}, {name: x, label: الشرح, type: text}]}
+          - {name: types, label: الأنواع والخيارات, type: object, list: true, fields: [{name: t, label: الاسم, type: string}, {name: x, label: الشرح, type: text}]}
+          - {name: need, label: ما نحتاجه منك, type: string, list: true}
+          - {name: faq, label: أسئلة عن الخدمة, type: object, list: true, fields: [{name: q, label: السؤال, type: string}, {name: a, label: الجواب, type: text}]}
       - name: projects
         label: من أعمالنا
         type: object
@@ -45,7 +52,7 @@ content:
   - name: items
     label: بنود الكشف الفني الجاهزة
     type: file
-    path: data/items.json
+    path: items.json
     fields:
       - name: items
         label: البنود
