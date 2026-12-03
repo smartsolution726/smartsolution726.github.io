@@ -64,12 +64,15 @@ td.n{width:80px}td.p{width:110px}td.t{width:120px;text-align:center;font-weight:
 </div>
 <div class="foot"><span>الخرطوم - أم درمان - بحري</span><b>+249900544243</b></div>
 </div>
+<datalist id="presets"></datalist>
 <script>
+var PRE={};fetch("data/items.json?"+Date.now()).then(function(r){return r.json()}).then(function(d){var h="";(d.items||[]).forEach(function(i){PRE[i.name]=i;h+="<option value=\""+String(i.name).replace(/"/g,"&quot;")+"\">"});document.getElementById("presets").innerHTML=h}).catch(function(){});
+document.addEventListener("change",function(e){var t=e.target;if(t.dataset&&t.dataset.c=="b"&&PRE[t.value]){var r=t.closest("tr"),p=PRE[t.value],s=r.querySelector("[data-c=s]"),pr=r.querySelector("[data-c=p]");if(s&&!s.value)s.value=p.specs||"";if(pr&&!pr.value&&p.price)pr.value=p.price;calc()}});
 var KEY='ss_survey_v1',$=function(i){return document.getElementById(i)};
 function nf(n){return (Math.round(n*100)/100).toLocaleString('en')}
 function num(v){return parseFloat(String(v).replace(/,/g,''))||0}
 function addRow(t,d){d=d||{};var b=document.querySelector('#'+t+' tbody'),r=document.createElement('tr');
-var inp=function(k,cls,mode){return '<td class="'+cls+'"><input data-c="'+k+'" '+(mode?'inputmode="decimal" ':'')+'value="'+(d[k]||'').toString().replace(/"/g,'&quot;')+'"></td>'};
+var inp=function(k,cls,mode){return '<td class="'+cls+'"><input data-c="'+k+'" '+(k=='b'?'list="presets" ':'')+''+(mode?'inputmode="decimal" ':'')+'value="'+(d[k]||'').toString().replace(/"/g,'&quot;')+'"></td>'};
 r.innerHTML=t=='items'?inp('q','n',1)+inp('b','')+inp('s','')+inp('p','p',1)+'<td class="t">0</td><td class="x noprint"><button onclick="delRow(this)">×</button></td>':inp('b','')+inp('q','n',1)+inp('p','p',1)+'<td class="t">0</td><td class="x noprint"><button onclick="delRow(this)">×</button></td>';
 b.appendChild(r);calc()}
 function delRow(b){b.closest('tr').remove();calc()}
