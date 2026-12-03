@@ -1,99 +1,68 @@
 {
   "items": [
     {
-      "name": "كاميرا خارجية 2MP",
-      "specs": "Bullet، H.265",
-      "price": ""
+      "name": "كاميرا خارجية 4M",
+      "specs": "Bullet، H.265"
     },
     {
       "name": "كاميرا داخلية 2MP",
-      "specs": "Dome، H.265",
-      "price": ""
+      "specs": "Dome، H.265"
     },
     {
       "name": "كاميرا خارجية 4MP",
-      "specs": "Bullet، H.265",
-      "price": ""
+      "specs": "Bullet، H.265"
     },
     {
       "name": "كاميرا PTZ",
-      "specs": "دوارة",
-      "price": ""
+      "specs": "دوارة"
     },
     {
-      "name": "جهاز تسجيل NVR 8 قنوات",
-      "specs": "",
-      "price": ""
+      "name": "جهاز تسجيل NVR 8 قنوات"
     },
     {
-      "name": "جهاز تسجيل NVR 16 قناة",
-      "specs": "",
-      "price": ""
+      "name": "جهاز تسجيل NVR 16 قناة"
     },
     {
-      "name": "جهاز تسجيل DVR 8 قنوات",
-      "specs": "",
-      "price": ""
+      "name": "جهاز تسجيل DVR 8 قنوات"
     },
     {
       "name": "هارد ديسك مراقبة 2TB",
-      "specs": "Surveillance",
-      "price": ""
+      "specs": "Surveillance"
     },
     {
       "name": "هارد ديسك مراقبة 4TB",
-      "specs": "Surveillance",
-      "price": ""
+      "specs": "Surveillance"
     },
     {
       "name": "هارد ديسك مراقبة 8TB",
-      "specs": "Surveillance",
-      "price": ""
+      "specs": "Surveillance"
     },
     {
-      "name": "سويتش PoE 8 منافذ",
-      "specs": "",
-      "price": ""
+      "name": "سويتش PoE 8 منافذ"
     },
     {
-      "name": "سويتش PoE 16 منفذ",
-      "specs": "",
-      "price": ""
+      "name": "سويتش PoE 16 منفذ"
     },
     {
-      "name": "كيبل شبكة Cat6 (متر)",
-      "specs": "",
-      "price": ""
+      "name": "كيبل شبكة Cat6 (متر)"
     },
     {
-      "name": "كيبل Cat6 (بوكس 305م)",
-      "specs": "",
-      "price": ""
+      "name": "كيبل Cat6 (بوكس 305م)"
     },
     {
-      "name": "محوّل كهرباء 12V",
-      "specs": "",
-      "price": ""
+      "name": "محوّل كهرباء 12V"
     },
     {
-      "name": "راوتر واي فاي",
-      "specs": "",
-      "price": ""
+      "name": "راوتر واي فاي"
     },
     {
-      "name": "شاشة مراقبة",
-      "specs": "",
-      "price": ""
+      "name": "شاشة مراقبة"
     },
     {
-      "name": "UPS",
-      "specs": "",
-      "price": ""
+      "name": "UPS"
     },
     {
-      "name": "رولات وموصلات RJ45",
-      "specs": "",
-      "price": ""
+      "name": "رولات وموصلات RJ45"
     }
   ]
 }
