@@ -1,0 +1,57 @@
+media:
+  input: img
+  output: /img
+content:
+  - name: site
+    label: محتوى الموقع
+    type: file
+    path: data/content.json
+    fields:
+      - name: services
+        label: الخدمات
+        type: object
+        list: true
+        fields:
+          - {name: icon, label: الأيقونة, type: select, options: {values: [{value: camera, label: كاميرا}, {value: wifi, label: واي فاي}, {value: shield, label: درع}, {value: remote, label: جوال}, {value: tools, label: صيانة}, {value: building, label: مبنى}]}}
+          - {name: title, label: العنوان, type: string}
+          - {name: text, label: الوصف, type: text}
+      - name: projects
+        label: من أعمالنا
+        type: object
+        list: true
+        fields:
+          - {name: tag, label: التصنيف, type: string}
+          - {name: title, label: عنوان المشروع, type: string}
+          - {name: text, label: الوصف, type: text}
+          - {name: big, label: الرقم الكبير (مثال 16), type: string}
+          - {name: label, label: النص تحت الرقم, type: string}
+          - {name: sub, label: سطر صغير, type: string}
+      - name: faq
+        label: الأسئلة الشائعة
+        type: object
+        list: true
+        fields:
+          - {name: q, label: السؤال, type: string}
+          - {name: a, label: الجواب, type: text}
+      - name: contact
+        label: بيانات التواصل
+        type: object
+        fields:
+          - {name: whatsapp, label: رقم واتساب بدون + (مثال 249900544243), type: string}
+          - {name: phone_display, label: الرقم للعرض, type: string}
+          - {name: email, label: الإيميل, type: string}
+          - {name: facebook, label: رابط فيسبوك, type: string}
+          - {name: tiktok, label: رابط تيك توك, type: string}
+  - name: items
+    label: بنود الكشف الفني الجاهزة
+    type: file
+    path: data/items.json
+    fields:
+      - name: items
+        label: البنود
+        type: object
+        list: true
+        fields:
+          - {name: name, label: البيان, type: string}
+          - {name: specs, label: المواصفات, type: string}
+          - {name: price, label: السعر الافتراضي (اختياري), type: string}
